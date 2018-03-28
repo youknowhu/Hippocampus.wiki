@@ -12,3 +12,9 @@
         * State: `session`
 
 ### *N.B. All other components will be rendered inside Main (NavBar and Footer remain static on each page)*
+
+## Session
+* `SessionFormContainer` + `SessionForm`
+   * State: `errors.login`
+
+---INSERT WIREFRAME---
