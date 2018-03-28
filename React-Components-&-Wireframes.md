@@ -23,7 +23,7 @@
 * `SpotListingContainer` + `SpotListing`
    * State: `listings[:id]`
 
----INSERT WIREFRAME---
+![Spot Listing](https://github.com/youknowhu/Hippocampus/blob/master/lib/assets/Wireframe_SpotListing.png)
 
 ## Reviews
 * `ReviewsIndexContainer` + `ReviewsIndex`
