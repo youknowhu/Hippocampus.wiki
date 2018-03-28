@@ -18,3 +18,14 @@
    * State: `errors.login`
 
 ---INSERT WIREFRAME---
+
+## SpotListing
+* `SpotListingContainer` + `SpotListing`
+   * State: `listings[:id]`
+
+## Reviews
+* `ReviewsIndexContainer` + `ReviewsIndex`
+  * State: `reviews`, `users`
+  * Components:
+     * `ReviewIndexItem`
+        * State: `reviews[:id]`, `users[:id]`
