@@ -1,6 +1,6 @@
 Welcome to the Hippocampus wiki!
 
-#Hippocampus Proposal
+# Hippocampus Proposal
 
 [Hippocampus - Live Site]() (Link coming soon!)
 + [MVP List](MVP-List)
