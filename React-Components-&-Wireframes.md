@@ -17,7 +17,7 @@
 * `SessionFormContainer` + `SessionForm`
    * State: `errors.login`
 
----INSERT WIREFRAME---
+![Sessions Wireframe](https://github.com/youknowhu/Hippocampus/blob/master/lib/assets/Wireframe_SessionForm.png)
 
 ## SpotListing
 * `SpotListingContainer` + `SpotListing`
