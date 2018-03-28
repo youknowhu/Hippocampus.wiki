@@ -9,7 +9,6 @@
 
 ***
 
-
 ### NavBar
 * `NavBar`
   * Components: 
