@@ -38,7 +38,7 @@
 * `BookingContainer` + `BookingModule` 
   * State: `listings[:id]`,`bookings`
 
----INSERT WIREFRAME---
+![Wireframe - Bookings](https://github.com/youknowhu/Hippocampus/blob/master/lib/assets/Wireframe_Booking.png)
 
 ## Search
 * `SearchContainer` + `Search`
