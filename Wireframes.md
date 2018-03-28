@@ -2,12 +2,13 @@
 
 ### Functional Component Hierarchy
 * `Root`
-  * App
-     * NavBar
-     * Main
-     * Footer
+  * `App`
+     * `NavBar`
+     * `Main`
+     * `Footer`
 
 ### NavBar
-* NavBar
+* `NavBar`
   * Components: 
-S
+     * `SessionButtonsContainer` + `SessionsButton`
+        * State: `session`
