@@ -42,9 +42,15 @@
 
 ## Search
 * `SearchContainer` + `Search`
-  * State: `listings`, `filters`
   * Components: 
-     * Filters: 
-        * State: `filters`
+     * `FiltersContainer` + `Filters`: 
+        * Components: 
+           *`Filter categories`
+               * Components:
+                   *`Filter Items`
+     * 'ListingsIndexContainer` + `ListingsIndex`: 
+        * Components: 
+            *`ListingsIndexItem`
 
+         
 ---INSERT WIREFRAME---
