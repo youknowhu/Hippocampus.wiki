@@ -1,5 +1,5 @@
 Welcome to the Hippocampus wiki!
-+ MVP List(mvp-list)
++ MVP List(MVP-List)
 + Database Schema(database-schema)
 + Routes(routes)
 + Sample State(sample-state)
