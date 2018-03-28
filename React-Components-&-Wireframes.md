@@ -43,7 +43,7 @@
 ## Search
 * `SearchContainer` + `Search`
   * Components: 
-     * `FiltersContainer` + `Filters`: 
+     * `FiltersIndexContainer` + `FiltersIndex`: 
         * Components: 
            *`Filter categories`
                * Components:
