@@ -1,6 +1,6 @@
 Welcome to the Hippocampus wiki!
-+ MVP List
-+ Database Schema
-+ Routes
-+ Sample State
-+ Component Hierarchy with Wireframes 
++ MVP List(mvp-list)
++ Database Schema(database-schema)
++ Routes(routes)
++ Sample State(sample-state)
++ Component Hierarchy with Wireframes (wireframes)
