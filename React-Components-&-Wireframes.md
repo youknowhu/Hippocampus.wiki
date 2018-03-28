@@ -32,7 +32,7 @@
      * `ReviewIndexItem`
         * State: `reviews[:id]`, `users[:id]`
 
----INSERT WIREFRAME---
+![Reviews](https://github.com/youknowhu/Hippocampus/blob/master/lib/assets/Wireframe_Reviews.png)
 
 ## Bookings
 * `BookingContainer` + `BookingModule` 
