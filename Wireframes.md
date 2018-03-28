@@ -7,6 +7,9 @@
      * `Main`
      * `Footer`
 
+***
+
+
 ### NavBar
 * `NavBar`
   * Components: 
