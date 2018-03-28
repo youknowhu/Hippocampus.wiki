@@ -1,6 +1,6 @@
 # Hippocampus Proposal
 
-Hippocampus - Live Site (Link coming soon!)
+Hippocampus - Live Site (Coming soon!)
 + [MVP List](MVP-List)
 + [Database Schema](database-schema)
 + [Routes](routes)
