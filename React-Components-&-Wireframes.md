@@ -53,4 +53,4 @@
             *`ListingsIndexItem`
 
          
----INSERT WIREFRAME---
+![Wireframe Search](https://github.com/youknowhu/Hippocampus/blob/master/lib/assets/Wireframe_Search.png)
