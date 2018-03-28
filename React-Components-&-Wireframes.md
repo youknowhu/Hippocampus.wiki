@@ -11,7 +11,7 @@
      * `SessionButtonsContainer` + `SessionsButton`
         * State: `session`
 
-_***N.B. All other components will be rendered inside Main (NavBar and Footer remain static on each page)***_
+***_N.B. All other components will be rendered inside Main (NavBar and Footer remain static on each page)_***
 
 ## Session
 * `SessionFormContainer` + `SessionForm`
