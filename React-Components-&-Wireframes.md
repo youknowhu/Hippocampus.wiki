@@ -23,9 +23,28 @@
 * `SpotListingContainer` + `SpotListing`
    * State: `listings[:id]`
 
+---INSERT WIREFRAME---
+
 ## Reviews
 * `ReviewsIndexContainer` + `ReviewsIndex`
   * State: `reviews`, `users`
   * Components:
      * `ReviewIndexItem`
         * State: `reviews[:id]`, `users[:id]`
+
+---INSERT WIREFRAME---
+
+## Bookings
+* `BookingContainer` + `BookingModule` 
+  * State: `listings[:id]`,`bookings`
+
+---INSERT WIREFRAME---
+
+## Search
+* `SearchContainer` + `Search`
+  * State: `listings`, `filters`
+  * Components: 
+     * Filters: 
+        * State: `filters`
+
+---INSERT WIREFRAME---
