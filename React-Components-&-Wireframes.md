@@ -48,7 +48,7 @@
            *`Filter categories`
                * Components:
                    *`Filter Items`
-     * 'ListingsIndexContainer` + `ListingsIndex`: 
+     * `ListingsIndexContainer` + `ListingsIndex`: 
         * Components: 
             *`ListingsIndexItem`
 
