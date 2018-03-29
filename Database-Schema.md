@@ -21,6 +21,7 @@
 | `id`  | integer | not null, primary key |
 | `host_id`  | integer |  not null, indexed, foreign key |
 | `title` | string | not null |
+| `daily_cost` | float | not null |
 | `is_private` | boolean | not null |
 | `is_camping` | boolean | not null _(alternative is glamping)_ |
 | `allows_pets` | boolean | not null |
@@ -28,7 +29,23 @@
 | `check_in_after` | datetime | not null | 
 | `check_out_before` | datetime | not null | 
 | `location_longitude` | float | not null | 
-| `location_latitude` | float | not null | 
+| `location_latitude` | float | not null |
+| `created_at` | datetime | not null |
+| `updated_at` |datetime | not null 
 
-* `author_id` references `users`
-* index on `host_id`
+* index on foreign key `host_id`, which  references `users`
+
+## `bookings`
+
+| column name | data type | details |
+| -- |:---:| --|
+| `id`  | integer | not null, primary key |
+| `guest_id`  | integer |  not null, indexed, foreign key |
+| `listing_id`  | integer |  not null, indexed, foreign key |
+| `start_date` | datetime | not null |
+| `end_date` | datetime | not null |
+| `num_guests` | integer | not null  |
+| `total_cost` | float | not null |
+
+* index on foreign key `guest_id`, which  references `users`
+* index on foreign key `listing_id`, which  references `listings`
