@@ -9,7 +9,8 @@
         first_name: kimmy,
         last_name: hu,
         img_url: './images/abc.jpg',
-        created_at: '03:03:03 03/01/2018' //used to display how long user has been part of the Hippocampus community
+        created_at: '03:03:03 03/01/2018' 
+        //used to display how long user has been part of the Hippocampus community
       },
       2: {
         id: 2,
@@ -35,7 +36,8 @@
         check_out_before '12 PM', 
         location_longitude: 88.888888,
         location_latitude: 88.888888,
-        listing_photos_ids: [1, 3, 5, 10, 15] //will use listing_photos associations and jBuilder to build this array of ids
+        listing_photos_ids: [1, 3, 5, 10, 15] 
+        //will use listing_photos associations and jBuilder to build this array of ids
       }, 
     }, 
     bookings: {
@@ -47,7 +49,8 @@
         end_date: 04/03/2018, 
         num_guests: 8, 
         total_cost: 50,
-        created_at: '03:03:03 03/01/2018' //used in case of any scheduling conflicts
+        created_at: '03:03:03 03/01/2018' 
+        //used in case of any scheduling conflicts
       },
       557: {
         id: 557, 
