@@ -47,7 +47,7 @@
 | `photo_order` | integer | not null _(used to order photos on listing, use order `1` for cover photo)_ |
 
 * index on foreign key `listing_id`, which  references `listings`
-* index on [`listing_id, `photo_order`], unique: true
+* index on [`listing_id`, `photo_order`], unique: true
 
 ## `bookings`
 
