@@ -22,7 +22,7 @@
 | `host_id`  | integer |  not null, indexed, foreign key |
 | `title` | string | not null |
 | `is_private` | boolean | not null |
-| `is_camping` | boolean | not null (alternative is glamping) |
+| `is_camping` | boolean | not null _(alternative is glamping)_ |
 | `allows_pets` | boolean | not null |
 | `max_capacity` | integer | not null |
 | `check_in_after` | datetime | not null | 
@@ -30,4 +30,5 @@
 | `location_longitude` | float | not null | 
 | `location_latitude` | float | not null | 
 
+* `author_id` references `users`
 * index on `host_id`
