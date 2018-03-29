@@ -75,6 +75,7 @@
 | `id`  | integer | not null, primary key |
 | `listing_id` | integer | not null, indexed, foreign key  |
 | `image_url` | string | not null | 
-| `photo_order` | integer | not null _(used to order photos, use order `1` for cover photo)_ |
+| `photo_order` | integer | not null _(used to order photos on listing, use order `1` for cover photo)_ |
 
 * index on foreign key `listing_id`, which  references `listings`
+* index on [`listing_id, `photo_order`], unique: true
