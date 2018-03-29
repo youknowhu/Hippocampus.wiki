@@ -29,8 +29,8 @@
 | `is_camping` | boolean | not null _(alternative is glamping)_ |
 | `allows_pets` | boolean | not null |
 | `max_capacity` | integer | not null |
-| `check_in_after` | datetime | not null | 
-| `check_out_before` | datetime | not null | 
+| `check_in_after` | string | not null | 
+| `check_out_before` | string | not null | 
 | `location_longitude` | float | not null | 
 | `location_latitude` | float | not null |
 | `created_at` | datetime | not null |
