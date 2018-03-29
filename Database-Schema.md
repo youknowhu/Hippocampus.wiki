@@ -24,7 +24,7 @@
 | `host_id`  | integer |  not null, indexed, foreign key |
 | `title` | string | not null |
 | `body` | textarea | not null |
-| `daily_cost` | float | not null |
+| `daily_cost` | integer | not null |
 | `is_private` | boolean | not null |
 | `is_camping` | boolean | not null _(alternative is glamping)_ |
 | `allows_pets` | boolean | not null |
