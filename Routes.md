@@ -26,10 +26,10 @@
 
 
 ## Frontend Routes
-`/` - home page
-`/signup` - splash page to sign up
-`/explore` - search page
-`/explore/:location` - search page with specified coordinate parameters
-`/explore/:location/:queryParams` - search page with coordinate params and filter params (e.g. pet friendly camping)
-`/listings/:id` - show page for specific listing
-`/listings/:id/:dateParams` - listings page with specific date params entered for potential booking
+* `/` - home page
+* `/signup` - splash page to sign up
+* `/explore` - search page
+* `/explore/:location` - search page with specified coordinate parameters
+* `/explore/:location/:queryParams` - search page with coordinate params and filter params (e.g. pet friendly camping)
+* `/listings/:id` - show page for specific listing
+* `/listings/:id/:dateParams` - listings page with specific date params entered for potential booking
