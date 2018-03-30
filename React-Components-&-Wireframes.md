@@ -39,7 +39,7 @@
 
 ## Bookings
 * `BookingContainer` + `BookingModule` 
-  * Route: `/listings/:id/` and `/listings/:id/:dateParams` -- reviews are embedded on listings page, do not have their own route.
+  * Route: `/listings/:id/` and `/listings/:id/:dateParams` -- bookings are embedded on listings page, do not have their own route.
   * State: `listings[:id]`,`bookings`
 
 ![Wireframe - Bookings](https://github.com/youknowhu/Hippocampus/blob/master/lib/assets/Wireframe_Booking.png)
