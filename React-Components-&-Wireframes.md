@@ -15,8 +15,7 @@
 
 ## Session
 * `SessionFormContainer` + `SessionForm`
-   * Route: 
-   * `/#/signup` and  `/#/login`
+   * Route: `/#/signup` and  `/#/login`
    * State: `errors.login`
 
 ![Sessions Wireframe](https://github.com/youknowhu/Hippocampus/blob/master/lib/assets/Wireframe_SessionForm%20(1).png)
