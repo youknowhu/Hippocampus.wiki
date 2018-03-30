@@ -22,7 +22,7 @@
 
 ### **`reviews`**
 * `GET /api/listings/:listing_id/reviews` - retrieve all reviews for specific listing
-* `POST /api/reviews/` - Create review
+* `POST /api/reviews/` - create review
 
 
 ## Frontend Routes
