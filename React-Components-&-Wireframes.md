@@ -23,13 +23,14 @@
 
 ## SpotListing
 * `SpotListingContainer` + `SpotListing`
-
+   * Route: `/listings/:id/` and `/listings/:id/:dateParams`
    * State: `listings[:id]`
 
 ![Spot Listing](https://github.com/youknowhu/Hippocampus/blob/master/lib/assets/Wireframe_SpotListing.png)
 
 ## Reviews
 * `ReviewsIndexContainer` + `ReviewsIndex`
+  * Route: `/listings/:id/` -- reviews are embedded on listings page, do not have their own route.
   * State: `reviews`, `users`
   * Components:
      * `ReviewIndexItem`
@@ -39,12 +40,15 @@
 
 ## Bookings
 * `BookingContainer` + `BookingModule` 
+  * Route: `/listings/:id/` and `/listings/:id/:dateParams` -- reviews are embedded on listings page, do not have their own route.
   * State: `listings[:id]`,`bookings`
 
 ![Wireframe - Bookings](https://github.com/youknowhu/Hippocampus/blob/master/lib/assets/Wireframe_Booking.png)
 
 ## Search
 * `SearchContainer` + `Search`
+  * Route: `/explore`, `/explore/:location/`, and `/explore/:location/:queryParams` 
+  * State: `listings`, `bookings`
   * Components: 
      * `FiltersIndexContainer` + `FiltersIndex`: 
         * Components: 
