@@ -61,7 +61,7 @@
          
 ![Wireframe Search](https://github.com/youknowhu/Hippocampus/blob/master/lib/assets/Wireframe_Search.png)
 
-## Home
+## Homepage
 Very few components will be displayed on home page, wireframe below for reference:
   * Route: `/`
   * State: `listings[:id]`
