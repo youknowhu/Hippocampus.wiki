@@ -1,5 +1,7 @@
 # Hippocampus Proposal
 
+![Hippocampus logo](https://github.com/youknowhu/Hippocampus/blob/master/lib/assets/Hippocampus%20Logo%20-%20hippo%20image.jpg)
+
 Hippocampus - Live Site (Coming soon!)
 + [User Flows](UX-Flows)
 + [MVP List](MVP-List)
