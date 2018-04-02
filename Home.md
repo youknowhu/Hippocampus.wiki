@@ -1,6 +1,6 @@
-# Hippocampus Proposal
-
 Welcome to the Hippocampus Wiki! For a breakdown of Hippocampus user flows, database schema, routes, see the detailed pages below. 
+
+# Hippocampus Proposal
 
 ![Hippocampus logo](https://github.com/youknowhu/Hippocampus/blob/master/lib/assets/Hippocampus%20Logo%20-%20hippo%20image.jpg)
 
