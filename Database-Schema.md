@@ -34,7 +34,7 @@
 | `location_longitude` | float | not null | 
 | `location_latitude` | float | not null |
 | `created_at` | datetime | not null |
-| `updated_at` |datetime | not null 
+| `updated_at` | datetime | not null 
 
 * index on foreign key `host_id`, which  references `users`
 
