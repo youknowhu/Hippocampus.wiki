@@ -1,4 +1,4 @@
-Welcome to the Hippocampus Wiki! For a breakdown of Hippocampus user flows, database schema, routes, see the detailed pages below. 
+Welcome to the Hippocampus Wiki! 
 
 # Hippocampus Proposal
 
