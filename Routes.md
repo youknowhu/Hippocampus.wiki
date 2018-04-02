@@ -21,7 +21,6 @@
 * `DELETE /api/bookings/:id/` - cancel booking
 
 ### **`reviews`**
-* `GET /api/listings/:listing_id/reviews` - retrieve all reviews for specific listing
 * `POST /api/reviews/` - create review
 
 
