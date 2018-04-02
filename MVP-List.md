@@ -7,18 +7,21 @@
 
 **3. Listing (04/05/2018, 1.5 days)**
 - Users can view listing show page.
+- Users can see a homepage of listings
 
 **4. Review (04/06/2018, 1 day)**
-- Users can see reviews for listings
-- Logged in users can  add reviews  
+- Users can _read_ reviews for listings
+- Logged in users can _create_ reviews  
+- Logged in users can _update_ or _delete_ their own reviews
 
 **5. Bookings (04/9/2018, 1 day)**
-- Logged in users can book a listing. 
+- Logged in users can _create_ a listing booking. 
+- Logged in users can _delete_ a booking they created (cancel booking). 
 - Non-Logged in users will be prompted to create an account to proceed with booking. 
 
 **6. Search (04/11/2018, 2 days)**
 - Users can select pre-defined filters that auto-fill search categories.
-- Users can filter search categories that immediately change listings and Google Maps  results
+- Users can filter search categories that immediately change listings and Google Maps results
 
 _Seed data/finalize styling (4/12/2018, 1 day)_
 
