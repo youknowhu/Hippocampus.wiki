@@ -56,8 +56,8 @@
 | `id`  | integer | not null, primary key |
 | `guest_id`  | integer |  not null, indexed, foreign key |
 | `listing_id`  | integer |  not null, indexed, foreign key |
-| `start_date` | datetime | not null |
-| `end_date` | datetime | not null |
+| `start_date` | date | not null |
+| `end_date` | date | not null |
 | `num_guests` | integer | not null  |
 | `total_cost` | float | not null |
 | `created_at` | datetime | not null |
