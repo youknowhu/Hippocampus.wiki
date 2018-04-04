@@ -79,9 +79,9 @@
     listingPhotos: {
        56: {
          id: 56,
-         listing_id: 40, 
-         image_url: './images/def.jpg',
-         photo_order: 1
+         listingId: 40, 
+         imageUrl: './images/def.jpg',
+         order: 1
        }
     }
   },
