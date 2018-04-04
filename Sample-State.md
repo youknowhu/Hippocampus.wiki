@@ -80,7 +80,7 @@
        56: {
          id: 56,
          listingId: 40, 
-         imageUrl: './images/def.jpg',
+         imgUrl: './images/def.jpg',
          order: 1
        }
     }
