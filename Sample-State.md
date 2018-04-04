@@ -36,8 +36,8 @@
         maxCapacity: 10, 
         checkInAfter: '4 PM'
         checkOutBefore '12 PM', 
-        locationLongitude: 88.888888,
-        locationLatitude: 88.888888,
+        lat: 88.888888,
+        lng: 88.888888,
         listingPhotosIds: [1, 3, 5, 10, 15], 
         listingReviewIds: [3, 5, 6, 8, 17],
         listingBookingIds: [1, 5, 6, 8, 28],
