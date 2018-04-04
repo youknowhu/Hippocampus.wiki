@@ -31,8 +31,8 @@
 | `max_capacity` | integer | not null |
 | `check_in_after` | string | not null | 
 | `check_out_before` | string | not null | 
-| `location_longitude` | float | not null | 
-| `location_latitude` | float | not null |
+| `lat` | float | not null | 
+| `lng` | float | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null 
 
