@@ -38,10 +38,10 @@
         checkOutBefore '12 PM', 
         lat: 88.888888,
         lng: 88.888888,
-        listingPhotosIds: [1, 3, 5, 10, 15], 
-        listingReviewIds: [3, 5, 6, 8, 17],
-        listingBookingIds: [1, 5, 6, 8, 28],
         iconUrl: './images/ghi.jpg'
+        listingPhotoIds: [1, 3, 5, 10, 15], 
+        listingReviewIds: [3, 5, 6, 8, 17],
+        listingBookingIds: [1, 5, 6, 8, 28]
       }, 
     }, 
     bookings: {
