@@ -7,7 +7,6 @@
 
 **3. Listing (04/05/2018, 1.5 days)**
 - Users can view listing show page.
-- Users can see a homepage of listings
 
 **4. Review (04/06/2018, 1 day)**
 - Users can _read_ reviews for listings
