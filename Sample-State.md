@@ -11,7 +11,9 @@
         firstName: kimmy,
         lastName: hu,
         imgUrl: './images/abc.jpg',
+        zip: '94612',
         createdAt: '03:03:03 03/01/2018' 
+
         //used to display how long user has been part of the Hippocampus community
       },
       2: {
@@ -19,6 +21,7 @@
         username: simplesample,
         firstName: Simple,
         lastName: Sample,
+        zip: '94110',
         imgUrl: './images/simplesample.jpg',
         createdAt: '03:05:03 03/02/2018'
       },
