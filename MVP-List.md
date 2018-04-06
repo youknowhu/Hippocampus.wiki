@@ -11,7 +11,8 @@
 **4. Review (04/06/2018, 1 day)**
 - Users can _read_ reviews for listings
 - Logged in users can _create_ reviews  
-- Logged in users can _update_ or _delete_ their own reviews
+- Logged in users can _update_ their own reviews
+- Logged in users can _delete_ their own reviews
 
 **5. Bookings (04/9/2018, 1 day)**
 - Logged in users can _create_ a listing booking. 
