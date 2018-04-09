@@ -15,7 +15,7 @@
 - Logged in users can _delete_ their own reviews
 
 **5. Bookings (04/9/2018, 1 day)**
-- Logged in users can _create_ a listing booking. 
+- Logged in users can _create_ a booking. 
 - Logged in users can _delete_ a booking they created (cancel booking). 
 - Non-Logged in users will be prompted to create an account to proceed with booking. 
 
