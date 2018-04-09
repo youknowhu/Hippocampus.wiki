@@ -66,7 +66,6 @@
         startDate: 04/15/2018, 
         endDate: 04/23/2018, 
         numGuests: 3, 
-        totalCost: 140,
         createdAt: '03:03:03 03/15/2018' 
       }
     },
