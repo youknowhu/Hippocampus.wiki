@@ -61,7 +61,6 @@
 | `start_date` | date | not null |
 | `end_date` | date | not null |
 | `num_guests` | integer | not null  |
-| `total_cost` | float | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
