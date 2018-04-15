@@ -2,7 +2,7 @@ Welcome to the Hippocampus Wiki!
 
 # Hippocampus Proposal
 
-![Hippocampus logo](https://github.com/youknowhu/Hippocampus/blob/master/lib/assets/Hippocampus%20Logo%20-%20hippo%20image.jpg)
+![Hippocampus logo](https://res.cloudinary.com/deor0br3s/image/upload/v1523651286/HippocampusPNG.png)
 
 
 [Hippocampus - Live Site](https://camp-hippocampus.herokuapp.com)
